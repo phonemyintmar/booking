@@ -25,11 +25,11 @@ The database design is centered around the booking flow.
 - `ClassEntity` stores each bookable fitness or wellness class. (Same as packages, named classes as table but named ClassEntity in the code due to java restrictions))
 - `Booking` links a user, a class, and the user package used for the booking.
 - `PaymentCard` stores saved cards for a user.
-- `Transaction` records important financial and booking-related actions for audit and history purposes.
+- `Transaction` records important financial and booking-related actions for audit and history purposes. When a user buys a package, or books a booking, cancel booking, waitlist a class or get refunded, the credit movements and the financial movements will be recorded here for reconcilatory purposes.
 
 ## Authentication Flow and How to Test
 
-Swagger UI is available at `http://localhost:8087/swagger-ui/index.html`.
+Swagger UI will be available at `http://localhost:8087/swagger-ui/index.html`. after application setup.
 
 To test the authentication flow:
 
